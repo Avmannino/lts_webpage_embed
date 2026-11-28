@@ -19,8 +19,6 @@ import allAgesIcon from "../assets/icons/icons8-birth-date-100.png";
 import calendarIcon from "../assets/icons/icons8-calendar-50.png";
 import coachingIcon from "../assets/icons/icons8-coaching-100.png";
 import skatesIcon from "../assets/icons/icons8-hockey-skates-50.png";
-import fallQrCode from "../assets/fall_registration_qr_lts.png";
-
 
 export default function App() {
   // ✅ Reusable shadow token
@@ -32,12 +30,6 @@ export default function App() {
   const WINTER_BG = "bg-[#4b3d74]";
 
   // ✅ LINKS (from the site)
-  const FALL_LTS_REG_URL =
-    "https://tms.ezfacility.com/OnlineRegistrations/Register.aspx?CompanyID=8390&GroupID=4084755#SelectRegistrationType";
-
-  const PRESCHOOL_LTS_REG_URL =
-    "https://tms.ezfacility.com/OnlineRegistrations/Register.aspx?CompanyID=8390&GroupID=4104307";
-
   const WINTER_LTS_REG_URL =
     "https://tms.ezfacility.com/OnlineRegistrations/Register.aspx?CompanyID=8390&GroupID=4129085#SelectRegistrationType";
 
@@ -79,106 +71,6 @@ export default function App() {
     { label: "Sundays", time: "2:00 PM – 2:30 PM", dates: WINTER_SUNDAY_DATES },
     { label: "Thursdays (Preschoolers)", time: "1:45 PM – 2:15 PM", dates: WINTER_THURSDAY_DATES },
     { label: "Thursdays (Preschoolers)", time: "2:15 PM – 2:45 PM", dates: WINTER_THURSDAY_DATES },
-  ];
-
-  // Fall 2026 schedule — Sep 8 through Nov 13, 10 weeks
-  const FALL_SCHEDULE = [
-    {
-      label: "Tuesdays",
-      time: "3:20 PM – 3:50 PM",
-      dates: [
-        "Sep 8, 2026",
-        "Sep 15, 2026",
-        "Sep 22, 2026",
-        "Sep 29, 2026",
-        "Oct 6, 2026",
-        "Oct 13, 2026",
-        "Oct 20, 2026",
-        "Oct 27, 2026",
-        "Nov 3, 2026",
-        "Nov 10, 2026",
-      ],
-    },
-    {
-      label: "Tuesdays",
-      time: "3:50 PM – 4:20 PM",
-      dates: [
-        "Sep 8, 2026",
-        "Sep 15, 2026",
-        "Sep 22, 2026",
-        "Sep 29, 2026",
-        "Oct 6, 2026",
-        "Oct 13, 2026",
-        "Oct 20, 2026",
-        "Oct 27, 2026",
-        "Nov 3, 2026",
-        "Nov 10, 2026",
-      ],
-    },
-    {
-      label: "Thursdays (Preschoolers)",
-      time: "12:00 PM – 12:30 PM",
-      dates: [
-        "Sep 10, 2026",
-        "Sep 17, 2026",
-        "Sep 24, 2026",
-        "Oct 1, 2026",
-        "Oct 8, 2026",
-        "Oct 15, 2026",
-        "Oct 22, 2026",
-        "Oct 29, 2026",
-        "Nov 5, 2026",
-        "Nov 12, 2026",
-      ],
-    },
-    {
-      label: "Thursdays (Preschoolers)",
-      time: "12:30 PM – 1:00 PM",
-      dates: [
-        "Sep 10, 2026",
-        "Sep 17, 2026",
-        "Sep 24, 2026",
-        "Oct 1, 2026",
-        "Oct 8, 2026",
-        "Oct 15, 2026",
-        "Oct 22, 2026",
-        "Oct 29, 2026",
-        "Nov 5, 2026",
-        "Nov 12, 2026",
-      ],
-    },
-    {
-      label: "Fridays",
-      time: "3:55 PM – 4:25 PM",
-      dates: [
-        "Sep 11, 2026",
-        "Sep 18, 2026",
-        "Sep 25, 2026",
-        "Oct 2, 2026",
-        "Oct 9, 2026",
-        "Oct 16, 2026",
-        "Oct 23, 2026",
-        "Oct 30, 2026",
-        "Nov 6, 2026",
-        "Nov 13, 2026",
-      ],
-    },
-    {
-      label: "Fridays",
-      time: "4:25 PM – 4:55 PM",
-      dates: [
-        "Sep 11, 2026",
-        "Sep 18, 2026",
-        "Sep 25, 2026",
-        "Oct 2, 2026",
-        "Oct 9, 2026",
-        "Oct 16, 2026",
-        "Oct 23, 2026",
-        "Oct 30, 2026",
-        "Nov 6, 2026",
-        "Nov 13, 2026",
-      ],
-    },
   ];
 
   return (
@@ -358,7 +250,7 @@ export default function App() {
                 <InfoBox
                   iconImage={calendarIcon}
                   title="Class Options"
-                  description="Tues. Thurs. Fri. (Fall) | Sundays. Thurs (WInter)"
+                  description="Sundays | Thursdays (Preschoolers)"
                   iconSize="w-[40px] h-[40px]"
                   iconOffset="-mt-[6px]"
                   textOffset="-mt-[3.5px]"
@@ -607,202 +499,6 @@ export default function App() {
         </section>
       </div>
 
-      {/* Fall 2026 Section */}
-      <section className={`${PAGE_BG} py-10 pt-4`}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 xl:px-8">
-          <div className="my-5 h-px w-full bg-gradient-to-r from-transparent via-[#b2dbd7]/50 to-transparent" />
-
-          <div className="flex flex-col items-center gap-3 mb-2">
-            <h2 className="text-[1.7rem] sm:text-[2.15625rem] text-white text-center">
-              Fall 2026 Learn to Skate
-            </h2>
-
-            <p className="text-[#b2dbd7] font-bold tracking-wide text-center">
-              September 8th – November 13th
-            </p>
-          </div>
-
-          <div className="my-5 h-px w-full bg-gradient-to-r from-transparent via-[#b2dbd7]/50 to-transparent" />
-
-          <div className="flex justify-center w-full">
-            <div className="grid grid-cols-1 sm:grid-cols-3 items-stretch gap-6 sm:gap-x-10 w-full max-w-4xl">
-              <div className={`h-full flex [&>*]:h-full [&>*]:w-full [&>*]:mx-0 [&>*]:${SHADOW}`}>
-                <PriceCard
-                  title="1 Class"
-                  price="$350"
-                  description="One 30-min session per week"
-                  features={[
-                    "Any single Tuesday, Thursday or Friday slot",
-                    "10-week session",
-                  ]}
-                />
-              </div>
-
-              <div className={`h-full flex [&>*]:h-full [&>*]:w-full [&>*]:mx-0 [&>*]:${SHADOW}`}>
-                <PriceCard
-                  title="2 Classes"
-                  price="$525"
-                  description="Two 30-min sessions per week"
-                  features={[
-                    <>Same-day <strong>or</strong> Tue + Fri combo</>,
-                    "10-week session",
-                  ]}
-                />
-              </div>
-
-              <div className={`h-full flex [&>*]:h-full [&>*]:w-full [&>*]:mx-0 [&>*]:${SHADOW}`}>
-                <PriceCard
-                  title="Drop-in"
-                  price="$40"
-                  description="Per session"
-                  features={["No commitment required", "Pay as you go"]}
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Fall Schedule */}
-      <section className={`${PAGE_BG} pt-2 pb-0`}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 xl:px-8">
-          <h2 className="text-[1.5625rem] sm:text-[2.2625rem] mb-0 sm:mb-5 text-white text-center">
-            Fall 2026 Schedule
-          </h2>
-
-          <div className="my-5 h-px w-full bg-gradient-to-r from-transparent via-[#b2dbd7]/50 to-transparent" />
-        </div>
-      </section>
-
-      <div className="w-[92%] sm:w-full max-w-6xl mx-auto my-8 mt-2">
-        <div className={`relative overflow-hidden rounded-lg border border-white/20 p-4 sm:p-8 ${SHADOW}`}>
-          <div className={`absolute inset-0 ${CARD_OVERLAY} backdrop-blur-[2px]`} />
-
-          <div className="relative z-10">
-            <ScheduleTable items={FALL_SCHEDULE} />
-          </div>
-        </div>
-      </div>
-
-      {/* Registration */}
-      <section className={`${PAGE_BG} py-8 pb-10`}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 xl:px-8">
-          <h2 className="text-[1.5625rem] sm:text-[2.2625rem] mb-0 sm:mb-5 text-white text-center">
-            2026 Registration
-          </h2>
-
-          <div className="my-5 h-px w-full bg-gradient-to-r from-transparent via-[#b2dbd7]/50 to-transparent" />
-
-          <div className="w-[90%] sm:w-full max-w-5xl mx-auto my-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className={`relative overflow-hidden rounded-lg border border-white/20 p-4 sm:p-6 text-center ${SHADOW}`}>
-                <div className={`absolute inset-0 ${CARD_OVERLAY} backdrop-blur-[2px]`} />
-
-                <div className="relative z-10">
-                  <h3 className="text-white text-[1.15rem] sm:text-[1.4rem] mb-2 -mt-[6px]">
-                    Register for Fall
-                  </h3>
-
-                  <p className="text-white text-sm leading-relaxed">
-                    Use the QR code or click the link below to register for Fall Learn
-                    to Skate.
-                  </p>
-
-                  <img
-                    src={fallQrCode}
-                    alt="Fall Registration QR Code"
-                    className="mx-auto mt-4 w-[100px] sm:w-[130px] h-auto rounded-md bg-white p-2"
-                  />
-
-                  <a
-                    href={FALL_LTS_REG_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-4 inline-block font-bold underline underline-offset-4 text-blue-600 hover:text-blue-700 transition text-base sm:text-xl lg:text-2xl"
-                  >
-                    Click Here to Register
-                  </a>
-
-                  <div className="my-4 h-px w-full bg-white/25" />
-
-                  <h3 className="text-white text-[1.05rem] sm:text-[1.2rem] mb-2">
-                    Questions?
-                  </h3>
-
-                  <p className="text-white text-sm">
-                    Email:{" "}
-                    <a
-                      href="mailto:jwanderlingh@wingsarena.com"
-                      className="font-semibold underline underline-offset-2 hover:text-gray-300 transition"
-                    >
-                      jwanderlingh@wingsarena.com
-                    </a>
-                  </p>
-
-                  <div className="mt-3 text-white text-sm space-y-1">
-                    <p className="font-semibold text-white">Wings Arena</p>
-                    <p>5 Barry Place • Stamford, CT 06902</p>
-                    <p>(203) 357-1055</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className={`relative overflow-hidden rounded-lg border border-white/20 p-4 sm:p-6 text-center ${SHADOW}`}>
-                <div className={`absolute inset-0 ${CARD_OVERLAY} backdrop-blur-[2px]`} />
-
-                <div className="relative z-10">
-                  <h3 className="text-white text-[1.15rem] sm:text-[1.4rem] mb-2 -mt-[6px]">
-                    Register Your Preschooler
-                  </h3>
-
-                  <p className="text-white text-sm leading-relaxed">
-                    Use the QR code or click the link below to register your Preschooler for
-                    Learn to Skate.
-                  </p>
-
-                  <img
-                    src={`${import.meta.env.BASE_URL}qr-reg-preschool.png`}
-                    alt="Preschooler Registration QR Code"
-                    className="mx-auto mt-4 w-[100px] sm:w-[130px] h-auto rounded-md bg-white p-2"
-                  />
-
-                  <a
-                    href={PRESCHOOL_LTS_REG_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-4 inline-block font-bold underline underline-offset-4 text-blue-600 hover:text-blue-700 transition text-base sm:text-xl lg:text-2xl"
-                  >
-                    Click Here to Register
-                  </a>
-
-                  <div className="my-4 h-px w-full bg-white/25" />
-
-                  <h3 className="text-white text-[1.05rem] sm:text-[1.2rem] mb-2">
-                    Questions?
-                  </h3>
-
-                  <p className="text-white text-sm">
-                    Email:{" "}
-                    <a
-                      href="mailto:jwanderlingh@wingsarena.com"
-                      className="font-semibold underline underline-offset-2 hover:text-gray-300 transition"
-                    >
-                      jwanderlingh@wingsarena.com
-                    </a>
-                  </p>
-
-                  <div className="mt-3 text-white text-sm space-y-1">
-                    <p className="font-semibold text-white">Wings Arena</p>
-                    <p>5 Barry Place • Stamford, CT 06902</p>
-                    <p>(203) 357-1055</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className={`${PAGE_BG} py-12 sm:py-12 pt-0 sm:pt-12 mt-[35px] sm:mt-0 -translate-y-[15px]`}>
         <div className="max-w-[58.08rem] mx-auto px-4 sm:px-6 xl:px-8">
@@ -853,12 +549,7 @@ export default function App() {
                       February 21, 2027, with classes from 1:30–2:00 PM and 2:00–2:30 PM.
                       Preschool Learn to Skate runs on Thursdays from December 3, 2026 –
                       February 4, 2027, with classes from 1:45–2:15 PM and 2:15–2:45 PM.
-                    </p>
-
-                    <p>
-                      Fall Learn to Skate runs September 8 – November 13, 2026 with options on
-                      Tuesdays or Fridays. See the Schedule sections above for
-                      exact dates and times.
+                      See the Schedule section above for exact dates and times.
                     </p>
                   </AccordionContent>
                 </AccordionItem>
@@ -874,12 +565,6 @@ export default function App() {
                       week, or $625 for a full hour (1:30–2:30 PM). Preschool Learn to Skate
                       is $360 for the 10-week session. Drop-ins are welcome at $45 per
                       session — no commitment required.
-                    </p>
-
-                    <p>
-                      Fall Learn to Skate: one class per week is $350 for the 10-week session.
-                      Two classes per week is $525. Drop-ins are welcome at $40 per session —
-                      no commitment required.
                     </p>
                   </AccordionContent>
                 </AccordionItem>
