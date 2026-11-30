@@ -36,12 +36,11 @@ export default function App() {
   const WINTER_PRESCHOOL_LTS_REG_URL =
     "https://tms.ezfacility.com/OnlineRegistrations/Register.aspx?CompanyID=8390&GroupID=4129499";
 
-  // Winter 2026–27 — Sundays: Dec 6 through Feb 21, 12 weeks
+  // Winter 2026–27 — Sundays: Dec 6 through Feb 28, 12 weeks (no class Dec 27)
   const WINTER_SUNDAY_DATES = [
     "Dec 6, 2026",
     "Dec 13, 2026",
     "Dec 20, 2026",
-    "Dec 27, 2026",
     "Jan 3, 2027",
     "Jan 10, 2027",
     "Jan 17, 2027",
@@ -50,6 +49,7 @@ export default function App() {
     "Feb 7, 2027",
     "Feb 14, 2027",
     "Feb 21, 2027",
+    "Feb 28, 2027",
   ];
 
   // Winter 2026–27 — Thursdays (Preschoolers): Dec 3 through Feb 4, 10 weeks
@@ -301,7 +301,7 @@ export default function App() {
               </h2>
 
               <p className="text-[#b2dbd7] font-bold tracking-wide text-center">
-                December 3rd – February 21st
+                December 3rd – February 28th
               </p>
             </div>
 
@@ -546,7 +546,7 @@ export default function App() {
                   <AccordionContent className="text-white space-y-3">
                     <p>
                       Winter Learn to Skate runs on Sundays from December 6, 2026 –
-                      February 21, 2027, with classes from 1:30–2:00 PM and 2:00–2:30 PM.
+                      February 28, 2027 (no class December 27), with classes from 1:30–2:00 PM and 2:00–2:30 PM.
                       Preschool Learn to Skate runs on Thursdays from December 3, 2026 –
                       February 4, 2027, with classes from 1:45–2:15 PM and 2:15–2:45 PM.
                       See the Schedule section above for exact dates and times.
