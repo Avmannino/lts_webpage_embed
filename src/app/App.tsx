@@ -52,10 +52,11 @@ export default function App() {
     "Feb 28, 2027",
   ];
 
-  // Winter 2026–27 — Thursdays (Preschoolers): Dec 3 through Feb 25, 10 weeks (no class Dec 17, 24, 31)
+  // Winter 2026–27 — Thursdays (Preschoolers): Dec 3 through Feb 18, 10 weeks (no class Dec 24, 31)
   const WINTER_THURSDAY_DATES = [
     "Dec 3, 2026",
     "Dec 10, 2026",
+    "Dec 17, 2026",
     "Jan 7, 2027",
     "Jan 14, 2027",
     "Jan 21, 2027",
@@ -63,7 +64,6 @@ export default function App() {
     "Feb 4, 2027",
     "Feb 11, 2027",
     "Feb 18, 2027",
-    "Feb 25, 2027",
   ];
 
   const WINTER_SCHEDULE = [
@@ -548,7 +548,7 @@ export default function App() {
                       Winter Learn to Skate runs on Sundays from December 6, 2026 –
                       February 28, 2027 (no class December 27), with classes from 1:30–2:00 PM and 2:00–2:30 PM.
                       Preschool Learn to Skate runs on Thursdays from December 3, 2026 –
-                      February 25, 2027 (no class December 17, 24, or 31), with classes from 1:45–2:15 PM and 2:15–2:45 PM.
+                      February 18, 2027 (no class December 24 or 31), with classes from 1:45–2:15 PM and 2:15–2:45 PM.
                       See the Schedule section above for exact dates and times.
                     </p>
                   </AccordionContent>
